@@ -1,0 +1,35 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python & local application artifacts (kept strictly separate from this public site)
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.bat
+*.exe
+
+# Secrets, tokens & private configuration (never commit)
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*secret*
+*token*
+credentials*.json
+client_secret*.json
+
+# Local downloads, logs & test outputs
+downloads/
+output/
+logs/
+*.log

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="Lucifer Pin Organizer logo">
+  <defs>
+    <linearGradient id="lpo-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A2238" />
+      <stop offset="100%" stop-color="#0B0F19" />
+    </linearGradient>
+    <linearGradient id="lpo-accent" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#lpo-bg)" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="2" />
+  <!-- Top folder/collection tab geometry -->
+  <path d="M15 21C15 18.7909 16.7909 17 19 17H28.5L32.5 21H45C47.2091 21 49 22.7909 49 25V43C49 45.2091 47.2091 47 45 47H19C16.7909 47 15 45.2091 15 43V21Z" fill="#141B2D" stroke="#8B5CF6" stroke-width="2" stroke-linejoin="round" />
+  <!-- Organized inner grid / cards -->
+  <rect x="20" y="26" width="10" height="10" rx="2.5" fill="url(#lpo-accent)" />
+  <rect x="34" y="26" width="10" height="6" rx="2" fill="#F8FAFC" fill-opacity="0.92" />
+  <rect x="34" y="35" width="10" height="7" rx="2" fill="#8B5CF6" fill-opacity="0.55" stroke="#A78BFA" stroke-width="1" />
+  <rect x="20" y="39" width="10" height="3" rx="1.5" fill="#94A3B8" fill-opacity="0.7" />
+</svg>

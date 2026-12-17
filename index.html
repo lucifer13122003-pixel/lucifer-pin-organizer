@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lucifer Pin Organizer — A planned personal Windows automation utility designed to organize authorized saved-pin content, convert eligible images into PNG format, and manage local image collections securely.">
+  <meta name="referrer" content="no-referrer">
+  <title>Lucifer Pin Organizer — Organize. Convert. Simplify.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-logo" src="assets/images/logo.svg" alt="" width="36" height="36">
+        <span class="brand-name">Lucifer Pin Organizer</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="#features">Features</a></li>
+          <li><a class="nav-link" href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div>
+          <span class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Under Development
+          </span>
+          <h1 id="hero-title" class="hero-title">Lucifer Pin Organizer</h1>
+          <p class="hero-tagline">Organize. Convert. Simplify.</p>
+          <p class="hero-description">
+            A planned personal Windows automation utility designed to organize authorized saved-pin content,
+            convert eligible images into PNG format, and manage local image collections securely.
+          </p>
+          <div class="button-group">
+            <a class="btn btn-primary" href="#features">Explore Planned Features</a>
+            <a class="btn btn-secondary" href="privacy.html">Read Privacy Policy</a>
+          </div>
+        </div>
+
+        <aside class="hero-summary-card" aria-label="Application overview">
+          <h2 class="summary-card-title">Application Profile</h2>
+          <dl class="spec-list">
+            <div class="spec-item">
+              <dt>Publisher</dt>
+              <dd>Lucifer</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Application Type</dt>
+              <dd>Personal Windows automation utility</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Intended Audience</dt>
+              <dd>Single user (non-commercial)</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Cost &amp; Monetization</dt>
+              <dd>Free &middot; No ads &middot; No subscriptions</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Status</dt>
+              <dd>Planned / Under development</dd>
+            </div>
+            <div class="spec-item">
+              <dt>Planned Integration</dt>
+              <dd>Official Pinterest API v5 (subject to approval)</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" class="section" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Planned Capabilities</span>
+          <h2 id="features-heading" class="section-title">Designed for local, single-user organization</h2>
+          <p class="section-subtitle">
+            The capabilities below describe the planned design of the separate desktop automation tool.
+            None of these features are currently implemented, tested, or approved for API access.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Authorized Board Access</h3>
+            <p class="feature-desc">
+              Planned read access limited to boards and pins explicitly permitted by the user through official OAuth authorization.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Image Downloading</h3>
+            <p class="feature-desc">
+              Designed to retrieve eligible image files from authorized saved pins when the user holds permission to retain them locally.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">PNG Conversion</h3>
+            <p class="feature-desc">
+              Planned local conversion of downloaded eligible images into a consistent, lossless PNG format for uniform archiving.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Automatic File Renaming</h3>
+            <p class="feature-desc">
+              Intended to apply clean, predictable, filesystem-safe filenames to converted images based on structured naming rules.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Local Folder Organization</h3>
+            <p class="feature-desc">
+              Planned sorting of converted images into structured local Windows directories corresponding to user-selected boards.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Duplicate Detection</h3>
+            <p class="feature-desc">
+              Planned comparison against existing local records and file hashes to help prevent redundant downloads and storage waste.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">File Integrity Verification</h3>
+            <p class="feature-desc">
+              Designed to validate downloaded and converted files locally before marking any item as successfully processed.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="3 6 5 6 21 6"></polyline>
+                <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+                <path d="M10 11v6"></path>
+                <path d="M14 11v6"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Verified Saved-Pin Removal</h3>
+            <p class="feature-desc">
+              Planned optional cleanup that removes a saved pin from selected boards only after local verification, and only where authorized and permitted.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3 class="feature-title">One-Click Execution</h3>
+            <p class="feature-desc">
+              Planned support for launching personal automation runs directly on Windows via simple local BAT launcher scripts.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Local Data Storage</h3>
+            <p class="feature-desc">
+              Intended to store processing history, file records, and organized image collections exclusively on the user's local machine.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section section-alt" aria-labelledby="workflow-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Planned Workflow</span>
+          <h2 id="workflow-heading" class="section-title">How it is designed to work</h2>
+          <p class="section-subtitle">
+            Once developed and authorized under Pinterest API v5 policies, the local desktop utility is planned to follow a six-step pipeline.
+          </p>
+        </div>
+
+        <ol class="workflow-list">
+          <li class="workflow-step">
+            <span class="workflow-step-num" aria-hidden="true">1</span>
+            <h3 class="workflow-step-title">Connect via OAuth</h3>
+            <p class="workflow-step-desc">
+              Connect through authorized OAuth authentication using official Pinterest API v5 flows without exposing raw account passwords.
+            </p>
+          </li>
+          <li class="workflow-step">
+            <span class="workflow-step-num" aria-hidden="true">2</span>
+            <h3 class="workflow-step-title">Select Permitted Boards</h3>
+            <p class="workflow-step-desc">
+              Choose specific authorized boards to include in a local processing run rather than scanning unapproved resources.
+            </p>
+          </li>
+          <li class="workflow-step">
+            <span class="workflow-step-num" aria-hidden="true">3</span>
+            <h3 class="workflow-step-title">Retrieve Eligible Pins</h3>
+            <p class="workflow-step-desc">
+              Fetch pin metadata and check local processing history to identify new, eligible items and skip previously handled duplicates.
+            </p>
+          </li>
+          <li class="workflow-step">
+            <span class="workflow-step-num" aria-hidden="true">4</span>
+            <h3 class="workflow-step-title">Download &amp; Convert</h3>
+            <p class="workflow-step-desc">
+              Download authorized images that the user has permission to retain and convert them into standardized PNG files locally.
+            </p>
+          </li>
+          <li class="workflow-step">
+            <span class="workflow-step-num" aria-hidden="true">5</span>
+            <h3 class="workflow-step-title">Rename &amp; Verify Files</h3>
+            <p class="workflow-step-desc">
+              Apply structured filenames, place images into board-specific local folders, and verify file integrity and readable output.
+            </p>
+          </li>
+          <li class="workflow-step">
+            <span class="workflow-step-num" aria-hidden="true">6</span>
+            <h3 class="workflow-step-title">Optional Permitted Removal</h3>
+            <p class="workflow-step-desc">
+              Remove successfully processed saved pins only when explicitly enabled, verified locally, and permitted by API scope and policy.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="security" class="section" aria-labelledby="security-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Privacy &amp; Safeguards</span>
+          <h2 id="security-heading" class="section-title">Planned security and privacy principles</h2>
+          <p class="section-subtitle">
+            Security and data minimization are central design goals for both this informational site and the separate local application under development.
+          </p>
+        </div>
+
+        <div class="security-grid">
+          <ul class="security-list">
+            <li class="security-item">
+              <svg class="security-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <div>
+                <strong>Local-first architecture</strong>
+                <span>Designed to execute locally on the user's Windows machine without external application servers or cloud databases.</span>
+              </div>
+            </li>
+            <li class="security-item">
+              <svg class="security-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <div>
+                <strong>Minimum necessary API permissions</strong>
+                <span>Planned to request only the Pinterest API scopes strictly required for authorized board, pin, and optional cleanup actions.</span>
+              </div>
+            </li>
+            <li class="security-item">
+              <svg class="security-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <div>
+                <strong>Secure credential storage</strong>
+                <span>OAuth tokens and credentials are intended to be stored locally using protected Windows/OS credential mechanisms rather than plaintext public files.</span>
+              </div>
+            </li>
+            <li class="security-item">
+              <svg class="security-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <div>
+                <strong>No third-party analytics</strong>
+                <span>This public website uses no tracking scripts, advertising pixels, analytics services, or browser cookies.</span>
+              </div>
+            </li>
+            <li class="security-item">
+              <svg class="security-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <div>
+                <strong>No sale of personal data</strong>
+                <span>The project is strictly personal and non-commercial; no user data is sold, rented, or shared for advertising.</span>
+              </div>
+            </li>
+            <li class="security-item">
+              <svg class="security-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <div>
+                <strong>Removal disabled by default</strong>
+                <span>Any saved-pin removal capability is planned to remain disabled by default and require explicit opt-in configuration.</span>
+              </div>
+            </li>
+            <li class="security-item">
+              <svg class="security-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <div>
+                <strong>Verification before destructive operations</strong>
+                <span>Planned safeguards require confirmed local file creation and integrity checks before any permitted pin removal is attempted.</span>
+              </div>
+            </li>
+          </ul>
+
+          <aside class="privacy-callout" aria-label="Privacy policy summary">
+            <h3>Full Privacy Policy</h3>
+            <p>
+              Our privacy policy explains the distinction between this static informational website (hosted on GitHub Pages)
+              and the planned local Python application, including OAuth handling, local data storage, retention, and token revocation.
+            </p>
+            <a class="btn btn-primary" href="privacy.html">View Privacy Policy</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="disclaimer" class="section section-alt" aria-labelledby="disclaimer-heading">
+      <div class="container">
+        <div class="disclaimer-card">
+          <h2 id="disclaimer-heading">Important Project Disclaimer</h2>
+          <ul class="disclaimer-list">
+            <li>
+              <strong>Independent personal project:</strong> Lucifer Pin Organizer is an independent, single-user utility developed by Lucifer.
+            </li>
+            <li>
+              <strong>No Pinterest affiliation:</strong> This project is not affiliated with, sponsored by, or endorsed by Pinterest, Inc. "Pinterest" is a trademark of its respective owner.
+            </li>
+            <li>
+              <strong>Subject to API approval:</strong> Any future Pinterest integration depends on official Pinterest API v5 approval, granted OAuth permissions, and ongoing compliance with Pinterest Developer Guidelines and Terms of Service.
+            </li>
+            <li>
+              <strong>Content rights responsibility:</strong> Users must ensure they hold the necessary rights and permissions to download, convert, or retain any content.
+            </li>
+            <li>
+              <strong>Current status:</strong> The desktop automation application is currently under development. This repository hosts only public informational documentation and the privacy policy.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo.svg" alt="" width="28" height="28">
+            <span>Lucifer Pin Organizer</span>
+          </div>
+          <p class="footer-text">
+            Independent personal Windows automation project (under development).
+            Not affiliated with, sponsored by, or endorsed by Pinterest.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Contact Information</h2>
+          <p class="footer-text">
+            Publisher: Lucifer<br>
+            Public contact: <span class="pending-field">Pending publisher confirmation</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Lucifer Pin Organizer &middot; Personal Non-Commercial Project</span>
+        <span>Independent project &mdash; not affiliated with Pinterest</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
